@@ -1,0 +1,6 @@
+Serviceaccountkey.json
+docs 
+seed_data.py 
+venv 
+__pycache__ 
+views/__pycache__/* 
